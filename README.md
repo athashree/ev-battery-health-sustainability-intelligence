@@ -1,21 +1,21 @@
-# 🔋 AI-Based EV Battery Health & Sustainability Intelligence
+# EV Battery Health & Sustainability Intelligence
 
-## 📖 Project Overview
+##  Project Overview
 
 This project presents an AI-driven predictive battery analytics framework designed to enhance lifecycle management of lithium-ion batteries used in Electric Vehicles (EVs).
 
 Unlike traditional rule-based Battery Management Systems (BMS), this system predicts:
 
-- ✅ State of Health (SoH)
-- ✅ Remaining Useful Life (RUL)
-- ✅ Early degradation anomalies
-- ✅ Second-life reuse feasibility
+-  State of Health (SoH)
+-  Remaining Useful Life (RUL)
+-  Early degradation anomalies
+-  Second-life reuse feasibility
 
 The system transforms reactive battery monitoring into a predictive and intelligent analytics platform.
 
 ---
 
-## 🚨 Problem Statement
+##  Problem Statement
 
 Conventional Battery Management Systems:
 - Monitor voltage & temperature only
@@ -28,7 +28,7 @@ There is a need for an AI-based system that can forecast battery degradation, re
 
 ---
 
-## 🧠 Proposed Solution
+##  Proposed Solution
 
 An AI-powered predictive battery analytics system that:
 
@@ -44,7 +44,7 @@ An AI-powered predictive battery analytics system that:
 
 ---
 
-## 🏗️ System Architecture (9-Phase Pipeline)
+##  System Architecture (9-Phase Pipeline)
 
 1. NASA Data Ingestion  
 2. Synthetic EV Data Generation  
@@ -58,7 +58,7 @@ An AI-powered predictive battery analytics system that:
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 - Python 3.x  
 - NumPy  
@@ -71,7 +71,7 @@ An AI-powered predictive battery analytics system that:
 
 ---
 
-## 🔬 Feature Engineering Highlights
+##  Feature Engineering Highlights
 
 Advanced engineered features include:
 
@@ -86,7 +86,7 @@ These features capture nonlinear battery degradation physics.
 
 ---
 
-## 📊 Model Performance
+##  Model Performance
 
 Evaluation Metrics Used:
 - MAE (Mean Absolute Error)
@@ -100,7 +100,7 @@ Evaluation Metrics Used:
 
 ---
 
-## 🔄 Real-Time Streaming Simulation
+##  Real-Time Streaming Simulation
 
 - Simulates live battery sensor data
 - Predicts SoH & RUL dynamically
@@ -109,7 +109,7 @@ Evaluation Metrics Used:
 
 ---
 
-## ⚠️ Anomaly Detection Module
+##  Anomaly Detection Module
 
 Detects:
 - Sudden voltage drops
@@ -124,7 +124,7 @@ Uses:
 
 ---
 
-## ♻️ Reuse Decision Engine
+##  Reuse Decision Engine
 
 Automated second-life recommendations:
 
@@ -137,7 +137,7 @@ Promotes circular economy & sustainability.
 
 ---
 
-## 📊 Dashboard (Streamlit)
+##  Dashboard (Streamlit)
 
 Interactive dashboard provides:
 
@@ -149,7 +149,7 @@ Interactive dashboard provides:
 
 ---
 
-## 💪 Strengths
+##  Strengths
 
 - Large-scale real + synthetic dataset integration
 - Nonlinear modeling using XGBoost
@@ -160,7 +160,7 @@ Interactive dashboard provides:
 
 ---
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - LSTM-based time-series modeling
 - IoT hardware integration
@@ -170,9 +170,12 @@ Interactive dashboard provides:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
-Arshita Sharma  
-Puru Garg 
-Ritesh Sharma 
+Arshita Sharma
+
+Puru Garg
+
+Ritesh Sharma
+
 Shashikant
